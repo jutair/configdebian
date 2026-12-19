@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary and backup files
+*.bak
+*.save
+*.tmp
+*~
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+
+# Editors
+.vscode/
+.idea/
